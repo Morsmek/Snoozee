@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Snoozee</string>
+    <string name="neuroscience_tip">Complete the mini-game to stop the alarm.\n\nScience: Solving a puzzle activates your prefrontal cortex, raising alertness. By the time you finish, your brain is in full wake mode — going back to sleep becomes genuinely difficult.</string>
+    <string name="alarm_channel_name">Snoozee Alarms</string>
+    <string name="alarm_channel_description">Alarm firing notifications</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core palette -->
+    <color name="alarm_orange">#FF6B00</color>
+    <color name="alarm_red">#E53935</color>
+    <color name="alarm_background">#0D0D0D</color>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+
+    <!-- States -->
+    <color name="success_green">#4CAF50</color>
+    <color name="switch_track_tint">#444444</color>
+
+    <!-- Memory match cards -->
+    <color name="card_back">#2C2C2C</color>
+    <color name="card_back_text">#9E9E9E</color>
+    <color name="card_front">#FF6B00</color>
+    <color name="card_front_text">#FFFFFF</color>
+    <color name="card_matched">#1B5E20</color>
+
+    <!-- Day toggle -->
+    <color name="day_toggle_selected">#FF6B00</color>
+    <color name="day_toggle_unselected">#2C2C2C</color>
+    <color name="day_toggle_text_selected">#FFFFFF</color>
+    <color name="day_toggle_text_unselected">#9E9E9E</color>
+
+    <!-- Material theme required colors -->
+    <color name="purple_200">#FF6B00</color>
+    <color name="purple_500">#FF6B00</color>
+    <color name="purple_700">#E65100</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

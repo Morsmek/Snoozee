@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- System mono font alias used in item_alarm.xml for time display -->
+    <string name="font_family_roboto_mono">monospace</string>
+</resources>

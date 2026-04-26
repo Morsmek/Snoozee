@@ -1,0 +1,2 @@
+-keep class com.morsmek.snoozee.data.** { *; }
+-keepattributes *Annotation*

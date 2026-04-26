@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Alarm bell icon for Snoozee -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,16 C53,16 52,17 52,18L52,20.5C43,22 36,30 36,40L36,52L30,58L30,62L78,62L78,58L72,52L72,40C72,30 65,22 56,20.5L56,18C56,17 55,16 54,16Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,64 C48,67.3 50.7,70 54,70C57.3,70 60,67.3 60,64L48,64Z" />
+</vector>
